@@ -22,11 +22,11 @@ export default function Milestone() {
             <div className="md:w-1/2 flex justify-center md:justify-start">
               <div className="w-full bg-[#faf7f2] p-4 sm:p-5">
                 <img
-                  src="/assets/Golden%20Chariot/GC%202.JPG"
-                  alt="Golden Chariot - GC 2"
+                  src="/assets/Golden%20Chariot/GC_new.png"
+                  alt="Golden Chariot - Asia's Largest"
                   loading="lazy"
                   decoding="async"
-                  className="w-full max-w-none md:max-w-[520px] object-contain shadow-none mix-blend-multiply"
+                  className="w-full max-w-none md:max-w-[520px] object-contain shadow-none"
                 />
               </div>
             </div>
